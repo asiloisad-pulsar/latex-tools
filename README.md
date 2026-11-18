@@ -2,6 +2,9 @@
 
 Compile LaTeX documents with `latexmk` and view PDFs. Includes SyncTeX support, compile-on-save, integrated linting, and multiple build management.
 
+> [!NOTE]
+> This package is in maintenance mode. If you use [Lumine](https://github.com/lumine-code/lumine), you may be interested in [latex-tools](https://github.com/lumine-code/latex-tools) and [tasks](https://github.com/lumine-code/tasks).
+
 ## Features
 
 - **Compilation**: Build documents using `latexmk` with configurable engines.
