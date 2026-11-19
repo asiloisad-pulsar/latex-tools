@@ -115,14 +115,14 @@
     "cleanAuxFiles": {
       "order": 7,
       "title": "Clean auxiliary files after build",
-      "description": "Remove auxiliary files (.aux, .log, .out, etc.) after successful compilation.",
+      "description": "Remove the compiled document's auxiliary files after a successful build, using Clean patterns.",
       "type": "boolean",
       "default": false
     },
     "cleanExtensions": {
       "order": 8,
       "title": "Clean patterns",
-      "description": "List of file extensions to remove when cleaning (comma-separated, without dots). Used by the clean command.",
+      "description": "List of file extensions to remove when cleaning (comma-separated, without dots). Used by the clean command and after successful builds when automatic cleanup is enabled.",
       "type": "array",
       "default": [
         "aux",
