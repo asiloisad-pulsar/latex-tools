@@ -42,6 +42,16 @@ After installation, verify that `latexmk` is available in your PATH:
 latexmk --version
 ```
 
+### Pulsar on Flatpak
+
+Install `latexmk` and, if you use forward or backward search, `synctex` on the host system. The package runs them on the host via `flatpak-spawn --host`. Keep the project in a directory accessible to Pulsar and the host tools. Any executable path you set in the package settings must be a host path.
+
+Host execution requires access to the `org.freedesktop.Flatpak` D-Bus interface. For the Flathub version of Pulsar, grant it from a host terminal and restart Pulsar:
+
+```bash
+flatpak override --user --talk-name=org.freedesktop.Flatpak dev.pulsar_edit.Pulsar
+```
+
 ## Global configuration
 
 Use the `latex-tools:global-rc` command to open your global `latexmkrc` configuration file. This file allows you to customize `latexmk` behavior, such as adding support for glossaries:
